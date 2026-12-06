@@ -1,6 +1,5 @@
 module;
 
-#include <QtCore/QString>
 #include <QtGui/qopengl.h>
 
 #include <map>
@@ -193,8 +192,8 @@ void Window::initializeGeometry()
 void Window::initializeShaders()
 {
     m_program = std::make_unique<QOpenGLShaderProgram>();
-    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, QStringLiteral(":/vshader.glsl"));
-    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/fshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, qStringFromRawData(u":/vshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, qStringFromRawData(u":/fshader.glsl"));
     m_program->link();
 }
 
@@ -208,9 +207,9 @@ void Window::initializeTextures()
         return texture;
     };
 
-    m_cubeTexture = loadTexture(QStringLiteral(":/marble.jpg"));
-    m_floorTexture = loadTexture(QStringLiteral(":/metal.png"));
+    m_cubeTexture = loadTexture(qStringFromRawData(u":/marble.jpg"));
+    m_floorTexture = loadTexture(qStringFromRawData(u":/metal.png"));
 
-    m_windowTexture = loadTexture(QStringLiteral(":/window.png"));
+    m_windowTexture = loadTexture(qStringFromRawData(u":/window.png"));
     m_windowTexture->setWrapMode(QOpenGLTexture::ClampToEdge);
 }

@@ -1,6 +1,5 @@
 module;
 
-#include <QtCore/QString>
 #include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
 
@@ -149,13 +148,13 @@ void Window::initializeLampGeometry()
 void Window::initializeShaders()
 {
     m_program = std::make_unique<QOpenGLShaderProgram>();
-    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, QStringLiteral(":/vshader.glsl"));
-    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/fshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, qStringFromRawData(u":/vshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, qStringFromRawData(u":/fshader.glsl"));
     m_program->link();
 
     m_lampProgram = std::make_unique<QOpenGLShaderProgram>();
-    m_lampProgram->addShaderFromSourceFile(QOpenGLShader::Vertex, QStringLiteral(":/vlamp.glsl"));
-    m_lampProgram->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/flamp.glsl"));
+    m_lampProgram->addShaderFromSourceFile(QOpenGLShader::Vertex, qStringFromRawData(u":/vlamp.glsl"));
+    m_lampProgram->addShaderFromSourceFile(QOpenGLShader::Fragment, qStringFromRawData(u":/flamp.glsl"));
     m_lampProgram->link();
 }
 

@@ -102,10 +102,10 @@ Mesh Model::processMesh(aiMesh *mesh, const aiScene *scene)
     if (mesh->mMaterialIndex < scene->mNumMaterials) {
         aiMaterial *material = scene->mMaterials[mesh->mMaterialIndex];
         std::vector<Texture> diffuseMaps = loadMaterialTextures(
-            material, aiTextureType_DIFFUSE, QStringLiteral("texture_diffuse"));
+            material, aiTextureType_DIFFUSE, qStringFromRawData(u"texture_diffuse"));
         textures.insert(textures.end(), diffuseMaps.begin(), diffuseMaps.end());
         std::vector<Texture> specularMaps = loadMaterialTextures(
-            material, aiTextureType_SPECULAR, QStringLiteral("texture_specular"));
+            material, aiTextureType_SPECULAR, qStringFromRawData(u"texture_specular"));
         textures.insert(textures.end(), specularMaps.begin(), specularMaps.end());
     }
 

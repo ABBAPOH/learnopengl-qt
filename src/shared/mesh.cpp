@@ -10,6 +10,7 @@ module;
 
 module mesh;
 
+import qt_gui;
 import qt_opengl;
 
 Mesh::Mesh(QOpenGLFunctions_3_3_Core *funcs, std::vector<Vertex> vertices,
@@ -67,7 +68,7 @@ void Mesh::draw(QOpenGLShaderProgram &shaderProgram)
             number = QString::number(specularNr++);
 
         shaderProgram.setUniformValue(
-            QStringLiteral("%1%2").arg(name, number).toUtf8().constData(),
+            qStringFromRawData(u"%1%2").arg(name, number).toUtf8().constData(),
             static_cast<GLint>(i));
         m_funcs->glBindTexture(GL_TEXTURE_2D, textures[i].id);
     }

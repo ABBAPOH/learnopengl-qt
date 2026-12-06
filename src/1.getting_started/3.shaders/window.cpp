@@ -1,12 +1,12 @@
 module;
 
-#include <QtCore/QString>
 #include <QtGui/qopengl.h>
 
 #include <memory>
 
 module shaders;
 
+import qt_gui;
 import qt_opengl;
 
 void Window::initializeScene()
@@ -56,7 +56,7 @@ void Window::initializeGeometry()
 void Window::initializeShaders()
 {
     m_program = std::make_unique<QOpenGLShaderProgram>();
-    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, QStringLiteral(":/vshader.glsl"));
-    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/fshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, qStringFromRawData(u":/vshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, qStringFromRawData(u":/fshader.glsl"));
     m_program->link();
 }

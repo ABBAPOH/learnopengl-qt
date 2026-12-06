@@ -1,6 +1,5 @@
 module;
 
-#include <QtCore/QString>
 #include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
 
@@ -62,12 +61,12 @@ void Window::keyPressEvent(QKeyEvent *event)
 void Window::initializeShaders()
 {
     m_program = std::make_unique<QOpenGLShaderProgram>();
-    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, QStringLiteral(":/vshader.glsl"));
-    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/fshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Vertex, qStringFromRawData(u":/vshader.glsl"));
+    m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, qStringFromRawData(u":/fshader.glsl"));
     m_program->link();
 }
 
 void Window::initializeModel()
 {
-    m_model = std::make_unique<Model>(m_funcs, QStringLiteral(":/objects/backpack/backpack.obj"));
+    m_model = std::make_unique<Model>(m_funcs, qStringFromRawData(u":/objects/backpack/backpack.obj"));
 }
