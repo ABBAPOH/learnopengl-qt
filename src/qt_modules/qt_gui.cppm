@@ -1,9 +1,5 @@
 module;
 
-#include <QtCore/QString>
-
-#include <cstddef>
-
 #include <QtGui/QCursor>
 #include <QtGui/QFocusEvent>
 #include <QtGui/QGuiApplication>
@@ -18,17 +14,6 @@ module;
 #include <QtGui/QWindow>
 
 export module qt_gui;
-
-export using ::QString;
-
-// u"..." has static storage, so the QString can alias it without a copy.
-// N includes the terminating null; fromRawData wants the character count.
-export template <std::size_t N>
-[[nodiscard]] QString qStringFromRawData(const char16_t (&literal)[N]) noexcept
-{
-    static_assert(N > 0);
-    return QString::fromRawData(literal, qsizetype(N - 1));
-}
 
 export using ::QCursor;
 export using ::QFocusEvent;

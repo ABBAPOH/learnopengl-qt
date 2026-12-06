@@ -2,13 +2,12 @@ module;
 
 #include <assimp/scene.h>
 
-#include <QtCore/QString>
-
 #include <memory>
 #include <vector>
 
 export module model;
 
+import qt_core;
 import qt_opengl;
 import mesh;
 

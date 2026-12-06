@@ -2,9 +2,9 @@ module;
 
 #include <assimp/IOSystem.hpp>
 
-#include <QtCore/QString>
-
 export module qtassimpio;
+
+import qt_core;
 
 export class QtIOSystem : public Assimp::IOSystem
 {

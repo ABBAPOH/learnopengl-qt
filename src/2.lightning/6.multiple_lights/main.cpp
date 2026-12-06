@@ -1,6 +1,6 @@
-#include <QtCore/QCoreApplication>
-
 #include <assimp/Importer.hpp>
+
+import qt_core;
 
 import qt_gui;
 

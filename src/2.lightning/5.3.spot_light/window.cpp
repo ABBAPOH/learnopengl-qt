@@ -8,6 +8,7 @@ module;
 
 module spot_light;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import camera;

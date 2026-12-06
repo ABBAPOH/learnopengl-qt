@@ -2,13 +2,12 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <QtCore/QTime>
-
 #include <cmath>
 #include <memory>
 
 module material;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import camera;

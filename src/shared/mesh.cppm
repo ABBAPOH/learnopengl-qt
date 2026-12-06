@@ -1,12 +1,11 @@
 module;
 
-#include <QtCore/QString>
-
 #include <memory>
 #include <vector>
 
 export module mesh;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

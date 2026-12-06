@@ -1,12 +1,12 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QTimerEvent>
 
 #include <memory>
 
 module square;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

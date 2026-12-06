@@ -6,6 +6,7 @@ module;
 
 module color;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

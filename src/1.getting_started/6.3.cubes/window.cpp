@@ -1,13 +1,13 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QTimerEvent>
 
 #include <memory>
 #include <vector>
 
 module cubes;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

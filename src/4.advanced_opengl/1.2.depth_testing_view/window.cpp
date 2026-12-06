@@ -6,6 +6,7 @@ module;
 
 module depth_testing_view;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

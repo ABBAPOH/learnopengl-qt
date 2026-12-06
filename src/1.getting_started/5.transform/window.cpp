@@ -1,12 +1,12 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QtCore/QTime>
 
 #include <memory>
 
 module transform;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

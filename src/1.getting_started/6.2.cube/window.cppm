@@ -1,11 +1,10 @@
 module;
 
-#include <QTimerEvent>
-
 #include <memory>
 
 export module cube;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import basewindow;

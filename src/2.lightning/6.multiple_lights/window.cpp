@@ -1,6 +1,5 @@
 module;
 
-#include <QtCore/QByteArray>
 #include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
 
@@ -9,6 +8,7 @@ module;
 
 module multiple_lights;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import camera;

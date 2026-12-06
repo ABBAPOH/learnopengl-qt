@@ -8,6 +8,7 @@ module;
 
 module blending_sort;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 

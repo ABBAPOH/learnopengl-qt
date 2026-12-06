@@ -1,11 +1,10 @@
 module;
 
-#include <QTimerEvent>
-
 #include <memory>
 
 export module transform;
 
+import qt_core;
 import qt_opengl;
 import basewindow;
 

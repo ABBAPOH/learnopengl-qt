@@ -3,11 +3,11 @@ module;
 #include <assimp/IOStream.hpp>
 #include <assimp/IOSystem.hpp>
 
-#include <QtCore/QFile>
-
 #include <memory>
 
 module qtassimpio;
+
+import qt_core;
 
 namespace {
 

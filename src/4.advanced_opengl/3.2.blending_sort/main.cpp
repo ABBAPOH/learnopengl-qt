@@ -1,4 +1,4 @@
-#include <QtCore/QCoreApplication>
+import qt_core;
 
 import qt_gui;
 

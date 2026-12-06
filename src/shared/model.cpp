@@ -5,7 +5,6 @@ module;
 #include <assimp/scene.h>
 
 #include <QtCore/QDebug>
-#include <QtCore/QFileInfo>
 
 #include <memory>
 #include <utility>
@@ -13,6 +12,7 @@ module;
 
 module model;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import qtassimpio;
