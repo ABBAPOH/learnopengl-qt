@@ -1,4 +1,12 @@
-#include "window.h"
+module;
+
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLVertexArrayObject>
+
+#include <memory>
+
+module shaders;
 
 void Window::initializeScene()
 {
@@ -51,4 +59,3 @@ void Window::initializeShaders()
     m_program->addShaderFromSourceFile(QOpenGLShader::Fragment, QStringLiteral(":/fshader.glsl"));
     m_program->link();
 }
-
