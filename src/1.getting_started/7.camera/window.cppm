@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <camerawindow.h>
 
@@ -13,7 +12,9 @@
 #include <memory>
 #include <vector>
 
-class Window : public CameraWindow
+export module camera;
+
+export class Window : public CameraWindow
 {
 public:
     ~Window() override;
@@ -35,5 +36,3 @@ private:
     std::unique_ptr<QOpenGLTexture> m_texture2;
     std::vector<QVector3D> m_cubePositions;
 };
-
-#endif // WINDOW_H
