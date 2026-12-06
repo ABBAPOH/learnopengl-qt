@@ -1,6 +1,7 @@
-#include <QGuiApplication>
+#include <QtGui/QGuiApplication>
+#include <QtGui/QSurfaceFormat>
 
-#include "window.h"
+import cube;
 
 int main(int argc, char *argv[])
 {
