@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -7,9 +6,11 @@
 #include <QOpenGLShaderProgram>
 #include <QOpenGLVertexArrayObject>
 
+export module triangle;
+
 #include <memory>
 
-class Window : public BaseWindow
+export class Window : public BaseWindow
 {
 protected:
     void initializeScene() override;
@@ -23,5 +24,3 @@ private:
     QOpenGLVertexArrayObject m_vao;
     std::unique_ptr<QOpenGLShaderProgram> m_program;
 };
-
-#endif // WINDOW_H

@@ -1,4 +1,10 @@
-#include "window.h"
+module;
+
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLVertexArrayObject>
+
+module triangle;
 
 const char* const vertexShaderSource =
 "#version 330 core \n"
