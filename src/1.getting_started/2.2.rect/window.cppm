@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -9,7 +8,9 @@
 
 #include <memory>
 
-class Window : public BaseWindow
+export module rect;
+
+export class Window : public BaseWindow
 {
 protected:
     void initializeScene() override;
@@ -24,5 +25,3 @@ private:
     QOpenGLVertexArrayObject m_vao;
     std::unique_ptr<QOpenGLShaderProgram> m_program;
 };
-
-#endif // WINDOW_H
