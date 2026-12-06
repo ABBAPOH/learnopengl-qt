@@ -1,4 +1,19 @@
-#include "window.h"
+module;
+
+#include <QMatrix4x4>
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
+#include <QVector3D>
+
+#include <QtGui/QImage>
+#include <QtOpenGL/QOpenGLWindow>
+
+#include <memory>
+#include <vector>
+
+module cubes;
 
 Window::Window()
 {

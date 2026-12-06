@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -13,7 +12,9 @@
 #include <memory>
 #include <vector>
 
-class Window : public BaseWindow
+export module cubes;
+
+export class Window : public BaseWindow
 {
 public:
     Window();
@@ -42,5 +43,3 @@ private:
 
     std::vector<QVector3D> m_cubePositions;
 };
-
-#endif // WINDOW_H
