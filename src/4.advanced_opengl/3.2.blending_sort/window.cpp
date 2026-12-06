@@ -1,7 +1,19 @@
-#include "window.h"
+module;
+
+#include <QMatrix4x4>
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
+#include <QVector3D>
+
+#include <QtGui/QImage>
 
 #include <map>
+#include <memory>
 #include <ranges>
+
+module blending_sort;
 
 Window::~Window()
 {
