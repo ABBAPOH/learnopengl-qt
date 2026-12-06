@@ -1,6 +1,20 @@
-#include "window.h"
+module;
 
+#include <QMatrix4x4>
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
+#include <QVector3D>
+
+#include <QtGui/QImage>
 #include <QtGui/QKeyEvent>
+
+#include <basewindow.h>
+
+#include <memory>
+
+module direct_light;
 
 namespace {
 
