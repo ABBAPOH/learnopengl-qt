@@ -1,10 +1,7 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
-
-#include <QtGui/QImage>
 
 #include <map>
 #include <memory>
@@ -12,6 +9,7 @@ module;
 
 module blending_sort;
 
+import qt_gui;
 import qt_opengl;
 
 Window::~Window()

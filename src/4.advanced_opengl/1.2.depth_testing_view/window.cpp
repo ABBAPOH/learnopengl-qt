@@ -1,14 +1,13 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-
-#include <QtGui/QImage>
 
 #include <memory>
 
 module depth_testing_view;
 
+import qt_gui;
 import qt_opengl;
 
 Window::~Window()

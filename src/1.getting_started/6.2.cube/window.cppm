@@ -1,12 +1,12 @@
 module;
 
-#include <QMatrix4x4>
 #include <QTimerEvent>
 
 #include <memory>
 
 export module cube;
 
+import qt_gui;
 import qt_opengl;
 import basewindow;
 

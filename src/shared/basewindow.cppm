@@ -1,9 +1,8 @@
 module;
 
-#include <QtGui/QKeyEvent>
-
 export module basewindow;
 
+import qt_gui;
 import qt_opengl;
 
 export class BaseWindow : public QOpenGLWindow

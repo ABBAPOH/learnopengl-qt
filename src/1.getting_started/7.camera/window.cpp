@@ -1,16 +1,14 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
-
-#include <QtGui/QImage>
 
 #include <memory>
 #include <vector>
 
 module camera_example; // can't name it camera because it conflicts with the camera module
 
+import qt_gui;
 import qt_opengl;
 
 Window::~Window()

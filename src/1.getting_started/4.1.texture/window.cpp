@@ -2,12 +2,12 @@ module;
 
 #include <QtGui/qopengl.h>
 #include <QtCore/QDebug>
-#include <QtGui/QImage>
 
 #include <memory>
 
 module texture;
 
+import qt_gui;
 import qt_opengl;
 
 void Window::initializeScene()

@@ -1,12 +1,11 @@
 module;
 
-#include <QVector3D>
-
 #include <memory>
 #include <vector>
 
 export module camera_example;
 
+import qt_gui;
 import qt_opengl;
 import camerawindow;
 

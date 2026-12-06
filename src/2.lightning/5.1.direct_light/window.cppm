@@ -1,13 +1,10 @@
 module;
 
-#include <QVector3D>
-
-#include <QKeyEvent>
-
 #include <memory>
 
 export module direct_light;
 
+import qt_gui;
 import qt_opengl;
 import camerawindow;
 

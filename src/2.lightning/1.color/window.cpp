@@ -1,13 +1,13 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
 
 #include <memory>
 
 module color;
 
+import qt_gui;
 import qt_opengl;
 
 namespace {

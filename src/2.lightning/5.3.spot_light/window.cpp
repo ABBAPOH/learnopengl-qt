@@ -1,17 +1,15 @@
 module;
 
+#include <QtCore/QString>
+#include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
-
-#include <QtGui/QImage>
-#include <QtGui/QKeyEvent>
 
 #include <cmath>
 #include <memory>
 
 module spot_light;
 
+import qt_gui;
 import qt_opengl;
 import camera;
 

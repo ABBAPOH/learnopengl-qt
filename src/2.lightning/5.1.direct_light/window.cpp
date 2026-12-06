@@ -1,16 +1,14 @@
 module;
 
+#include <QtCore/QString>
+#include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
-
-#include <QtGui/QImage>
-#include <QtGui/QKeyEvent>
 
 #include <memory>
 
 module direct_light;
 
+import qt_gui;
 import qt_opengl;
 
 namespace {

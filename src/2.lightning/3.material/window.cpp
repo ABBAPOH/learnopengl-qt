@@ -1,8 +1,6 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
 
 #include <QtCore/QTime>
 
@@ -11,6 +9,7 @@ module;
 
 module material;
 
+import qt_gui;
 import qt_opengl;
 import camera;
 

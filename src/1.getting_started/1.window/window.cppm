@@ -1,10 +1,10 @@
 module;
 
-#include <QtCore/qobjectdefs.h>
-#include <QtGui/QKeyEvent>
+#include <QtCore/QObject>
 
 export module window;
 
+import qt_gui;
 import qt_opengl;
 
 export class Window : public QOpenGLWindow

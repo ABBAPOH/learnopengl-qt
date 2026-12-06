@@ -2,13 +2,12 @@ module;
 
 #include <QtGui/qopengl.h>
 #include <QtCore/QTime>
-#include <QtGui/QImage>
-#include <QtGui/QMatrix4x4>
 
 #include <memory>
 
 module transform;
 
+import qt_gui;
 import qt_opengl;
 
 Window::Window()

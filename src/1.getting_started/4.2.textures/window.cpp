@@ -1,12 +1,13 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QtGui/QImage>
 
 #include <memory>
 
 module textures;
 
+import qt_gui;
 import qt_opengl;
 
 Window::~Window()

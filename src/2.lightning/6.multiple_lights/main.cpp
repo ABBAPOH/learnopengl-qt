@@ -1,7 +1,8 @@
-#include <QtGui/QGuiApplication>
-#include <QtGui/QSurfaceFormat>
+#include <QtCore/QCoreApplication>
 
 #include <assimp/Importer.hpp>
+
+import qt_gui;
 
 import multiple_lights;
 

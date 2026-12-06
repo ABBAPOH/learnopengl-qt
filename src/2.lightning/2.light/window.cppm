@@ -1,11 +1,10 @@
 module;
 
-#include <QVector3D>
-
 #include <memory>
 
 export module light;
 
+import qt_gui;
 import qt_opengl;
 import camerawindow;
 

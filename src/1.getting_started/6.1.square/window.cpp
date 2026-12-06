@@ -1,15 +1,13 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
 #include <QTimerEvent>
-
-#include <QtGui/QImage>
 
 #include <memory>
 
 module square;
 
+import qt_gui;
 import qt_opengl;
 
 Window::Window()

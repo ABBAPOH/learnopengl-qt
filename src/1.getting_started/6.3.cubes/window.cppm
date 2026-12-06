@@ -1,14 +1,13 @@
 module;
 
-#include <QMatrix4x4>
 #include <QTimerEvent>
-#include <QVector3D>
 
 #include <memory>
 #include <vector>
 
 export module cubes;
 
+import qt_gui;
 import qt_opengl;
 import basewindow;
 

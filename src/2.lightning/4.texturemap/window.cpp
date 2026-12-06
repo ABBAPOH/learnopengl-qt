@@ -1,15 +1,13 @@
 module;
 
+#include <QtCore/QString>
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
-
-#include <QtGui/QImage>
 
 #include <memory>
 
 module texturemap;
 
+import qt_gui;
 import qt_opengl;
 
 namespace {

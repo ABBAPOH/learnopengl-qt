@@ -6,7 +6,6 @@ module;
 
 #include <QtCore/QDebug>
 #include <QtCore/QFileInfo>
-#include <QtGui/QImage>
 
 #include <memory>
 #include <utility>
@@ -14,6 +13,7 @@ module;
 
 module model;
 
+import qt_gui;
 import qt_opengl;
 import qtassimpio;
 

@@ -1,11 +1,10 @@
 module;
 
-#include <QtGui/QKeyEvent>
-
 #include <QtCore/QDebug>
 
 module basewindow;
 
+import qt_gui;
 import qt_opengl;
 
 BaseWindow::BaseWindow()

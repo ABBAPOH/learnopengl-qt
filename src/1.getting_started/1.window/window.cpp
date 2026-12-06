@@ -1,11 +1,11 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QtGui/QKeyEvent>
 #include <QtCore/QDebug>
 
 module window;
 
+import qt_gui;
 import qt_opengl;
 
 Window::Window()

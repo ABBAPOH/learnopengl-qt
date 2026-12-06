@@ -2,14 +2,12 @@ module;
 
 #include <QtCore/QString>
 
-#include <QtGui/QVector2D>
-#include <QtGui/QVector3D>
-
 #include <memory>
 #include <vector>
 
 export module mesh;
 
+import qt_gui;
 import qt_opengl;
 
 export struct Vertex {

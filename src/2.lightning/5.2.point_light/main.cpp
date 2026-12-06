@@ -1,5 +1,6 @@
-#include <QtGui/QGuiApplication>
-#include <QtGui/QSurfaceFormat>
+#include <QtCore/QCoreApplication>
+
+import qt_gui;
 
 import point_light;
 

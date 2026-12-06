@@ -1,15 +1,10 @@
 module;
 
 #include <QtCore/QObject>
-#include <QtGui/QMatrix4x4>
-
-#include <QWindow>
-#include <QKeyEvent>
-#include <QFocusEvent>
-#include <QMouseEvent>
-#include <QWheelEvent>
 
 export module camera;
+
+import qt_gui;
 
 export using QObjectPointer = QObject *;
 export using QWindowPointer = QWindow *;

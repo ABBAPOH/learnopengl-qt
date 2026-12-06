@@ -1,17 +1,14 @@
 module;
 
 #include <QtGui/qopengl.h>
-#include <QMatrix4x4>
-#include <QVector3D>
 #include <QTimerEvent>
-
-#include <QtGui/QImage>
 
 #include <memory>
 #include <vector>
 
 module cubes;
 
+import qt_gui;
 import qt_opengl;
 
 Window::Window()
