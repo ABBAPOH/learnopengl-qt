@@ -2,10 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <memory>
-
 export module texture;
 
+import std;
 import qt_opengl;
 import basewindow;
 

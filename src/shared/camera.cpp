@@ -6,11 +6,9 @@ module;
 #include <ApplicationServices/ApplicationServices.h>
 #endif
 
-#include <cmath>
-#include <stdexcept>
-
 module camera;
 
+import std;
 import qt_core;
 import qt_gui;
 

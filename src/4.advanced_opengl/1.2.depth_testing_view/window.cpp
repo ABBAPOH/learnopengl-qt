@@ -2,10 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <memory>
-
 module depth_testing_view;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

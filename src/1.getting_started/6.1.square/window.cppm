@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module square;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

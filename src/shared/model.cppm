@@ -2,11 +2,9 @@ module;
 
 #include <assimp/scene.h>
 
-#include <memory>
-#include <vector>
-
 export module model;
 
+import std;
 import qt_core;
 import qt_opengl;
 import mesh;

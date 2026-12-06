@@ -2,10 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <memory>
-
 module camerawindow;
 
+import std;
 import qt_opengl;
 
 CameraWindow::CameraWindow()

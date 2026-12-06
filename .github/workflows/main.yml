@@ -6,13 +6,16 @@ on:
 jobs:
   build-linux:
     name: Build on Linux
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
     - uses: actions/checkout@v1
     - name: Install packages
       run: |
         sudo apt-get update
-        sudo apt-get install -y build-essential libgl1-mesa-dev libglu1-mesa-dev libxkbcommon-dev libxcb-cursor-dev p7zip-full
+        sudo apt-get install -y build-essential libstdc++-15-dev libgl1-mesa-dev libglu1-mesa-dev libxkbcommon-dev libxcb-cursor-dev 7zip
+        if ! command -v 7z >/dev/null 2>&1; then
+          sudo ln -sf "$(command -v 7zz)" /usr/local/bin/7z
+        fi
     - name: Install Qt
       uses: ./.github/actions/download-qt
       with:
@@ -37,7 +40,9 @@ jobs:
         # Qt 6.12 qobject_impl.h exposes an anonymous-namespace type from a
         # module unit. GCC rejects that (https://bugreports.qt.io/browse/QTBUG-142513);
         # a newer GCC does not change the header. Clang accepts it.
-        qbs config profiles.qt.baseProfile clang-18
+        # Clang 18 does not define __GCC_DESTRUCTIVE_SIZE, so libstdc++'s std
+        # module fails to compile. 26.04's Clang 21 does.
+        qbs config profiles.qt.baseProfile clang-21
         qbs config defaultProfile qt
         qbs config --list
     - name: Build

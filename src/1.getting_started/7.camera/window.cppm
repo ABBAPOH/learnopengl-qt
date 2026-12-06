@@ -1,10 +1,6 @@
-module;
-
-#include <memory>
-#include <vector>
-
 export module camera_example;
 
+import std;
 import qt_gui;
 import qt_opengl;
 import camerawindow;

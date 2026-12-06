@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module depth_testing_view;
 
+import std;
 import qt_opengl;
 import camerawindow;
 

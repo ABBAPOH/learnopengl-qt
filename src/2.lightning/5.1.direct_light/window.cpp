@@ -3,10 +3,9 @@ module;
 #include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
 
-#include <memory>
-
 module direct_light;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

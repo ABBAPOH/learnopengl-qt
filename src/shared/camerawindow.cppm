@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module camerawindow;
 
+import std;
 import basewindow;
 import camera;
 

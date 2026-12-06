@@ -6,12 +6,9 @@ module;
 
 #include <QtCore/QDebug>
 
-#include <memory>
-#include <utility>
-#include <vector>
-
 module model;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

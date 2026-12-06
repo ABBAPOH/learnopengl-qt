@@ -2,12 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <map>
-#include <memory>
-#include <ranges>
-
 module blending_sort;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

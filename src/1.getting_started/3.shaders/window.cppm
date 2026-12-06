@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module shaders;
 
+import std;
 import qt_opengl;
 import basewindow;
 

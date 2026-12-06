@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module point_light;
 
+import std;
 import qt_gui;
 import qt_opengl;
 import camerawindow;

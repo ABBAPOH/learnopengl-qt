@@ -2,11 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <memory>
-#include <vector>
-
 module cubes;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

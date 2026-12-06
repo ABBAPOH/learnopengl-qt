@@ -3,10 +3,9 @@ module;
 #include <QtGui/qopengl.h>
 #include <QtCore/QDebug>
 
-#include <memory>
-
 module texture;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

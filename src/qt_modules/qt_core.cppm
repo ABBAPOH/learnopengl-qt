@@ -14,9 +14,9 @@ module;
 #include <QtCore/QTimerEvent>
 #include <QtCore/qtypes.h>
 
-#include <cstddef>
-
 export module qt_core;
+
+import std;
 
 export using ::QByteArray;
 export using ::QCoreApplication;

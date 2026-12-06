@@ -3,6 +3,7 @@ StaticLibrary {
     Depends { name: "Qt.core" }
     Depends { name: "Qt.gui" }
     Depends { name: "bundle" }
+    Depends { name: "CppStd" }
     bundle.isBundle: false
 
     qbsModuleProviders: ["Qt", "conan"]

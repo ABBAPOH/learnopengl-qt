@@ -4,6 +4,7 @@ CppApplication {
     Depends { name: "Qt.opengl" }
     Depends { name: "assimp" }
     Depends { name: "qt_modules" }
+    Depends { name: "CppStd" }
 
     qbsModuleProviders: ["Qt", "conan"]
     moduleProviders.conan.installDirectory: project.conanInstallPath

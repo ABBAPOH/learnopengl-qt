@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module blending_sort;
 
+import std;
 import qt_opengl;
 import camerawindow;
 

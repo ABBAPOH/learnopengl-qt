@@ -4,7 +4,7 @@ import qbs.Probes
 
 Project {
     name: "LearnOpenGL Qt"
-    minimumQbsVersion: "2.6.0"
+    minimumQbsVersion: "3.4.0"
     qbsSearchPaths: "qbs"
     // Override in CI: qbs resolve project.conanProfile:ci
     property string conanProfile

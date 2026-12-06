@@ -3,11 +3,9 @@ module;
 #include <QtCore/qnamespace.h>
 #include <QtGui/qopengl.h>
 
-#include <cmath>
-#include <memory>
-
 module spot_light;
 
+import std;
 import qt_core;
 import qt_gui;
 import qt_opengl;

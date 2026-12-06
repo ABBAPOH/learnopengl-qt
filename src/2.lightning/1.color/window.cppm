@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module color;
 
+import std;
 import qt_opengl;
 import camerawindow;
 

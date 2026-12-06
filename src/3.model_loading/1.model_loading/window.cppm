@@ -1,9 +1,6 @@
-module;
-
-#include <memory>
-
 export module model_loading;
 
+import std;
 import qt_gui;
 import qt_opengl;
 import camerawindow;

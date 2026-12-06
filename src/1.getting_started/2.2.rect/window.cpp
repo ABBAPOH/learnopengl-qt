@@ -2,10 +2,9 @@ module;
 
 #include <QtGui/qopengl.h>
 
-#include <memory>
-
 module rect;
 
+import std;
 import qt_opengl;
 
 const char* const vertexShaderSource =
