@@ -1,10 +1,7 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
 
 #include <QtGui/QImage>
@@ -12,6 +9,8 @@ module;
 #include <memory>
 
 module texturemap;
+
+import qt_opengl;
 
 namespace {
 

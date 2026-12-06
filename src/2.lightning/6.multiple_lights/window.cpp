@@ -1,10 +1,7 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
 
 #include <QtGui/QImage>
@@ -15,6 +12,7 @@ module;
 
 module multiple_lights;
 
+import qt_opengl;
 import camera;
 
 namespace {

@@ -7,12 +7,14 @@ module;
 #include <QtCore/QDebug>
 #include <QtCore/QFileInfo>
 #include <QtGui/QImage>
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
-#include <QtOpenGL/QOpenGLShaderProgram>
-#include <QtOpenGL/QOpenGLTexture>
+
+#include <memory>
+#include <utility>
+#include <vector>
 
 module model;
 
+import qt_opengl;
 import qtassimpio;
 
 Model::Model(QOpenGLFunctions_3_3_Core *funcs, const QString &path)

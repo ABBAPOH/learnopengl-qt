@@ -1,14 +1,10 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
-
 #include <memory>
 
 export module textures;
 
+import qt_opengl;
 import basewindow;
 
 export class Window : public BaseWindow

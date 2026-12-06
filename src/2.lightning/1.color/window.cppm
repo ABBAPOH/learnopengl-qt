@@ -1,13 +1,10 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
-
 #include <memory>
 
 export module color;
 
+import qt_opengl;
 import camerawindow;
 
 export class Window : public CameraWindow

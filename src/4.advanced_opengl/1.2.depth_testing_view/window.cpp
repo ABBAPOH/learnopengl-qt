@@ -1,16 +1,15 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 
 #include <QtGui/QImage>
 
 #include <memory>
 
 module depth_testing_view;
+
+import qt_opengl;
 
 Window::~Window()
 {

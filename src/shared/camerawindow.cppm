@@ -17,4 +17,3 @@ protected:
 
     std::unique_ptr<Camera> m_camera;
 };
-

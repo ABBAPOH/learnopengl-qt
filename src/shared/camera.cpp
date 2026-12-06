@@ -6,11 +6,12 @@ module;
 
 #include <QtCore/QDebug>
 
-#include <cmath>
-
 #ifdef Q_OS_MAC
 #include <ApplicationServices/ApplicationServices.h>
 #endif
+
+#include <cmath>
+#include <stdexcept>
 
 module camera;
 

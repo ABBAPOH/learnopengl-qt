@@ -1,15 +1,13 @@
 module;
 
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
+#include <QTimerEvent>
 
 #include <memory>
 
 export module square;
 
+import qt_opengl;
 import basewindow;
 
 export class Window : public BaseWindow

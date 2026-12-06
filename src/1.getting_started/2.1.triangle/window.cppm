@@ -1,13 +1,10 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
-
 #include <memory>
 
 export module triangle;
 
+import qt_opengl;
 import basewindow;
 
 export class Window : public BaseWindow

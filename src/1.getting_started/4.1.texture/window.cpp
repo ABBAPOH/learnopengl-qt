@@ -1,15 +1,14 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
-
+#include <QtGui/qopengl.h>
 #include <QtCore/QDebug>
 #include <QtGui/QImage>
 
 #include <memory>
 
 module texture;
+
+import qt_opengl;
 
 void Window::initializeScene()
 {
@@ -105,4 +104,3 @@ void Window::initializeTextures()
     m_funcs->glGenerateMipmap(GL_TEXTURE_2D);
     m_funcs->glBindTexture(GL_TEXTURE_2D, 0);
 }
-

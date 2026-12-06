@@ -1,9 +1,11 @@
 module;
 
-#include <QtOpenGL/QOpenGLWindow>
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
+#include <QtCore/qobjectdefs.h>
+#include <QtGui/QKeyEvent>
 
 export module window;
+
+import qt_opengl;
 
 export class Window : public QOpenGLWindow
 {

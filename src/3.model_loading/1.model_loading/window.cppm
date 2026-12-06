@@ -1,12 +1,12 @@
 module;
 
-#include <QOpenGLShaderProgram>
 #include <QKeyEvent>
 
 #include <memory>
 
 export module model_loading;
 
+import qt_opengl;
 import camerawindow;
 import model;
 

@@ -1,13 +1,15 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLShaderProgram>
 
 #include <QtGui/QKeyEvent>
 
 #include <memory>
 
 module model_loading;
+
+import qt_opengl;
 
 Window::Window()
 {

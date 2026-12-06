@@ -1,19 +1,14 @@
 module;
 
-
 #include <QVector3D>
 
 #include <QKeyEvent>
-
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 
 #include <memory>
 
 export module point_light;
 
+import qt_opengl;
 import camerawindow;
 
 export class Window : public CameraWindow

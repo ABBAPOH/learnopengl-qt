@@ -1,10 +1,10 @@
 module;
 
 #include <QtGui/QKeyEvent>
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
-#include <QtOpenGL/QOpenGLWindow>
 
 export module basewindow;
+
+import qt_opengl;
 
 export class BaseWindow : public QOpenGLWindow
 {

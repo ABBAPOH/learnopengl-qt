@@ -1,8 +1,12 @@
 module;
 
-#include <QOpenGLFunctions_3_3_Core>
+#include <QtGui/qopengl.h>
+
+#include <memory>
 
 module camerawindow;
+
+import qt_opengl;
 
 CameraWindow::CameraWindow()
     : m_camera(std::make_unique<Camera>())

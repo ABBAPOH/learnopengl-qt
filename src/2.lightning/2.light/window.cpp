@@ -1,14 +1,14 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
 
 #include <memory>
 
 module light;
+
+import qt_opengl;
 
 namespace {
 

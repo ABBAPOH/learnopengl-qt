@@ -2,16 +2,12 @@ module;
 
 #include <QVector3D>
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
-
 #include <memory>
 #include <vector>
 
 export module camera_example;
 
+import qt_opengl;
 import camerawindow;
 
 export class Window : public CameraWindow

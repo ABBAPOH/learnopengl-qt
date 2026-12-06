@@ -1,10 +1,7 @@
 module;
 
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
+#include <QTimerEvent>
 #include <QVector3D>
 
 #include <memory>
@@ -12,6 +9,7 @@ module;
 
 export module cubes;
 
+import qt_opengl;
 import basewindow;
 
 export class Window : public BaseWindow

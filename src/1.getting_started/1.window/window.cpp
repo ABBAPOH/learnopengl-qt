@@ -1,12 +1,12 @@
 module;
 
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
-#include <QtOpenGL/QOpenGLVersionFunctionsFactory>
-
+#include <QtGui/qopengl.h>
 #include <QtGui/QKeyEvent>
 #include <QtCore/QDebug>
 
 module window;
+
+import qt_opengl;
 
 Window::Window()
 {

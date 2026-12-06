@@ -1,18 +1,15 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
-
+#include <QtGui/qopengl.h>
 #include <QtCore/QTime>
 #include <QtGui/QImage>
 #include <QtGui/QMatrix4x4>
-#include <QtOpenGL/QOpenGLWindow>
 
 #include <memory>
 
 module transform;
+
+import qt_opengl;
 
 Window::Window()
 {
@@ -65,7 +62,6 @@ void Window::paintScene()
     m_funcs->glActiveTexture(GL_TEXTURE0);
     m_texture1->release();
 }
-
 
 void Window::timerEvent(QTimerEvent *event)
 {

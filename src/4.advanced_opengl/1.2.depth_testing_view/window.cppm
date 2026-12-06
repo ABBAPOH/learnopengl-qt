@@ -1,14 +1,10 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
-
 #include <memory>
 
 export module depth_testing_view;
 
+import qt_opengl;
 import camerawindow;
 
 export class Window : public CameraWindow

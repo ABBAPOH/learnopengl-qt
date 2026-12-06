@@ -1,16 +1,15 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 
 #include <QtGui/QImage>
 
 #include <memory>
 
 module stencil_testing;
+
+import qt_opengl;
 
 Window::~Window()
 {

@@ -1,10 +1,12 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
+#include <QtGui/qopengl.h>
+
+#include <memory>
 
 module triangle;
+
+import qt_opengl;
 
 const char* const vertexShaderSource =
 "#version 330 core \n"
@@ -74,4 +76,3 @@ void Window::initializeShaders()
     m_program->addShaderFromSourceCode(QOpenGLShader::Fragment, fragmentShaderSource);
     m_program->link();
 }
-

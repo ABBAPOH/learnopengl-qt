@@ -1,10 +1,7 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
 
 #include <QtGui/QImage>
@@ -14,6 +11,8 @@ module;
 #include <ranges>
 
 module blending_sort;
+
+import qt_opengl;
 
 Window::~Window()
 {

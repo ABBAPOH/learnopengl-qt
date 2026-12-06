@@ -1,19 +1,18 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
+#include <QTimerEvent>
 
 #include <QtGui/QImage>
-#include <QtOpenGL/QOpenGLWindow>
 
 #include <memory>
 #include <vector>
 
 module cubes;
+
+import qt_opengl;
 
 Window::Window()
 {

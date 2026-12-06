@@ -1,9 +1,7 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
 #include <QVector3D>
 
 #include <QtCore/QTime>
@@ -13,6 +11,7 @@ module;
 
 module material;
 
+import qt_opengl;
 import camera;
 
 namespace {

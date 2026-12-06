@@ -1,12 +1,13 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLVertexArrayObject>
+#include <QtCore/QString>
+#include <QtGui/qopengl.h>
 
 #include <memory>
 
 module shaders;
+
+import qt_opengl;
 
 void Window::initializeScene()
 {

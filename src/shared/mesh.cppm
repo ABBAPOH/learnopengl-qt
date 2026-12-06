@@ -1,10 +1,6 @@
 module;
 
 #include <QtCore/QString>
-#include <QtOpenGL/QOpenGLBuffer>
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
-#include <QtOpenGL/QOpenGLShaderProgram>
-#include <QtOpenGL/QOpenGLVertexArrayObject>
 
 #include <QtGui/QVector2D>
 #include <QtGui/QVector3D>
@@ -13,6 +9,8 @@ module;
 #include <vector>
 
 export module mesh;
+
+import qt_opengl;
 
 export struct Vertex {
     QVector3D position;

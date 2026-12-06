@@ -3,6 +3,7 @@ import qbs
 GuiLibrary {
     Depends { name: "Qt.opengl" }
     Depends { name: "assimp" }
+    Depends { name: "qt_modules" }
     name: "cameralib"
     files: [
         "basewindow.cpp",

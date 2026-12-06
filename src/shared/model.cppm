@@ -3,15 +3,13 @@ module;
 #include <assimp/scene.h>
 
 #include <QtCore/QString>
-#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
-#include <QtOpenGL/QOpenGLShaderProgram>
-#include <QtOpenGL/QOpenGLTexture>
 
 #include <memory>
 #include <vector>
 
 export module model;
 
+import qt_opengl;
 import mesh;
 
 export class Model

@@ -1,17 +1,16 @@
 module;
 
+#include <QtGui/qopengl.h>
 #include <QMatrix4x4>
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
+#include <QTimerEvent>
 
 #include <QtGui/QImage>
-#include <QtOpenGL/QOpenGLWindow>
 
 #include <memory>
 
 module square;
+
+import qt_opengl;
 
 Window::Window()
 {

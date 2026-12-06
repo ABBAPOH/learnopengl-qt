@@ -1,14 +1,12 @@
 module;
 
-#include <QOpenGLBuffer>
-#include <QOpenGLShaderProgram>
-#include <QOpenGLTexture>
-#include <QOpenGLVertexArrayObject>
+#include <QTimerEvent>
 
 #include <memory>
 
 export module transform;
 
+import qt_opengl;
 import basewindow;
 
 export class Window : public BaseWindow
