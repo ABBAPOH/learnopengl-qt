@@ -1,7 +1,5 @@
 module;
 
-#include <basewindow.h>
-
 #include <QMatrix4x4>
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
@@ -13,6 +11,8 @@ module;
 #include <vector>
 
 export module cubes;
+
+import basewindow;
 
 export class Window : public BaseWindow
 {

@@ -1,7 +1,5 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QVector3D>
 
 #include <QOpenGLBuffer>
@@ -13,6 +11,8 @@ module;
 #include <vector>
 
 export module camera;
+
+import camerawindow;
 
 export class Window : public CameraWindow
 {

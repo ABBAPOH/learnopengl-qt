@@ -1,12 +1,12 @@
-#ifndef BASEWINDOW_H
-#define BASEWINDOW_H
+module;
 
+#include <QtGui/QKeyEvent>
 #include <QtOpenGL/QOpenGLFunctions_3_3_Core>
 #include <QtOpenGL/QOpenGLWindow>
 
-class QKeyEvent;
+export module basewindow;
 
-class BaseWindow : public QOpenGLWindow
+export class BaseWindow : public QOpenGLWindow
 {
 public:
     BaseWindow();
@@ -25,5 +25,3 @@ protected:
 
     QOpenGLFunctions_3_3_Core *m_funcs {nullptr};
 };
-
-#endif // BASEWINDOW_H

@@ -1,7 +1,5 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QVector3D>
 
 #include <QOpenGLBuffer>
@@ -12,6 +10,8 @@ module;
 #include <memory>
 
 export module texturemap;
+
+import camerawindow;
 
 export class Window : public CameraWindow
 {

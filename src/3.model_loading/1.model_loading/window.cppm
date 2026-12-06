@@ -1,10 +1,11 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QOpenGLShaderProgram>
+#include <QKeyEvent>
 
 #include <memory>
+
+import camerawindow;
 
 class Model;
 

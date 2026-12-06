@@ -1,7 +1,5 @@
 module;
 
-#include <basewindow.h>
-
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLTexture>
@@ -10,6 +8,8 @@ module;
 #include <memory>
 
 export module transform;
+
+import basewindow;
 
 export class Window : public BaseWindow
 {

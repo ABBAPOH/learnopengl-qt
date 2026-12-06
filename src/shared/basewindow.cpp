@@ -1,10 +1,13 @@
-#include "basewindow.h"
+module;
 
 #include <QtOpenGL/QOpenGLVersionFunctionsFactory>
+#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
 
 #include <QtGui/QKeyEvent>
 
 #include <QtCore/QDebug>
+
+module basewindow;
 
 BaseWindow::BaseWindow()
 {

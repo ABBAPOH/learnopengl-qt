@@ -1,8 +1,8 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QVector3D>
+
+#include <QKeyEvent>
 
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
@@ -12,6 +12,8 @@ module;
 #include <memory>
 
 export module spot_light;
+
+import camerawindow;
 
 export class Window : public CameraWindow
 {

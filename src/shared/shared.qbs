@@ -6,11 +6,11 @@ GuiLibrary {
     name: "cameralib"
     files: [
         "basewindow.cpp",
-        "basewindow.h",
+        "basewindow.cppm",
         "camera.cpp",
         "camera.h",
         "camerawindow.cpp",
-        "camerawindow.h",
+        "camerawindow.cppm",
         "mesh.cpp",
         "mesh.h",
         "model.h",

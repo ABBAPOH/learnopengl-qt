@@ -1,14 +1,14 @@
 module;
 
-#include <basewindow.h>
-
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLVertexArrayObject>
 
+#include <memory>
+
 export module triangle;
 
-#include <memory>
+import basewindow;
 
 export class Window : public BaseWindow
 {

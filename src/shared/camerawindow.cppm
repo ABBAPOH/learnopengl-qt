@@ -1,12 +1,14 @@
-#ifndef CAMERAWINDOW_H
-#define CAMERAWINDOW_H
+module;
 
-#include "basewindow.h"
 #include "camera.h"
 
 #include <memory>
 
-class CameraWindow : public BaseWindow
+export module camerawindow;
+
+import basewindow;
+
+export class CameraWindow : public BaseWindow
 {
 public:
     CameraWindow();
@@ -17,4 +19,3 @@ protected:
     std::unique_ptr<Camera> m_camera;
 };
 
-#endif // CAMERAWINDOW_H

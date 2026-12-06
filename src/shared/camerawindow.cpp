@@ -1,4 +1,10 @@
-#include "camerawindow.h"
+module;
+
+#include "camera.h"
+
+#include <QOpenGLFunctions_3_3_Core>
+
+module camerawindow;
 
 CameraWindow::CameraWindow()
     : m_camera(std::make_unique<Camera>())

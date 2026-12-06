@@ -10,8 +10,6 @@ module;
 #include <QtGui/QImage>
 #include <QtGui/QKeyEvent>
 
-#include <basewindow.h>
-
 #include <memory>
 
 module point_light;

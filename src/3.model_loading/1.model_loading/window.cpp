@@ -5,7 +5,6 @@ module;
 
 #include <QtGui/QKeyEvent>
 
-#include <basewindow.h>
 #include <model.h>
 
 #include <memory>

@@ -1,7 +1,5 @@
 module;
 
-#include <basewindow.h>
-
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLVertexArrayObject>
@@ -9,6 +7,8 @@ module;
 #include <memory>
 
 export module rect;
+
+import basewindow;
 
 export class Window : public BaseWindow
 {

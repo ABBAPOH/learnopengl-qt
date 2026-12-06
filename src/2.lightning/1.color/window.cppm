@@ -1,7 +1,5 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLVertexArrayObject>
@@ -9,6 +7,8 @@ module;
 #include <memory>
 
 export module color;
+
+import camerawindow;
 
 export class Window : public CameraWindow
 {

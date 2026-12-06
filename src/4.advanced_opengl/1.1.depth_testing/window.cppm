@@ -1,7 +1,5 @@
 module;
 
-#include <camerawindow.h>
-
 #include <QOpenGLBuffer>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLTexture>
@@ -10,6 +8,8 @@ module;
 #include <memory>
 
 export module depth_testing;
+
+import camerawindow;
 
 export class Window : public CameraWindow
 {

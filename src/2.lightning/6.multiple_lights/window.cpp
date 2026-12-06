@@ -10,7 +10,6 @@ module;
 #include <QtGui/QImage>
 #include <QtGui/QKeyEvent>
 
-#include <basewindow.h>
 #include <camera.h>
 
 #include <cmath>
