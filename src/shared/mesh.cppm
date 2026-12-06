@@ -1,6 +1,6 @@
-#ifndef MESH_H
-#define MESH_H
+module;
 
+#include <QtCore/QString>
 #include <QtOpenGL/QOpenGLBuffer>
 #include <QtOpenGL/QOpenGLFunctions_3_3_Core>
 #include <QtOpenGL/QOpenGLShaderProgram>
@@ -12,19 +12,21 @@
 #include <memory>
 #include <vector>
 
-struct Vertex {
+export module mesh;
+
+export struct Vertex {
     QVector3D position;
     QVector3D normal;
     QVector2D texCoords;
 };
 
-struct Texture {
+export struct Texture {
     unsigned int id{};
     QString type;
     QString path;
 };
 
-class Mesh {
+export class Mesh {
 public:
     // mesh data
     std::vector<Vertex> vertices;
@@ -47,5 +49,3 @@ private:
     QOpenGLBuffer m_ebo{QOpenGLBuffer::IndexBuffer};
     std::unique_ptr<QOpenGLVertexArrayObject> m_vao;
 };
-
-#endif // MESH_H

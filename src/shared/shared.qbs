@@ -12,10 +12,10 @@ GuiLibrary {
         "camerawindow.cpp",
         "camerawindow.cppm",
         "mesh.cpp",
-        "mesh.h",
-        "model.h",
+        "mesh.cppm",
         "model.cpp",
-        "qtassimpio.h",
+        "model.cppm",
         "qtassimpio.cpp",
+        "qtassimpio.cppm",
     ]
 }

@@ -1,18 +1,20 @@
-#ifndef MODEL_H
-#define MODEL_H
+module;
 
-#include "mesh.h"
-
-#include <assimp/Importer.hpp>
-#include <assimp/postprocess.h>
 #include <assimp/scene.h>
 
+#include <QtCore/QString>
+#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
+#include <QtOpenGL/QOpenGLShaderProgram>
 #include <QtOpenGL/QOpenGLTexture>
 
 #include <memory>
 #include <vector>
 
-class Model
+export module model;
+
+import mesh;
+
+export class Model
 {
 public:
     Model(QOpenGLFunctions_3_3_Core *funcs, const QString &path);
@@ -33,5 +35,3 @@ private:
                                               const QString &typeName);
     unsigned int textureFromFile(const QString &path);
 };
-
-#endif // MODEL_H

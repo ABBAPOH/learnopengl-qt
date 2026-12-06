@@ -5,11 +5,10 @@ module;
 
 #include <memory>
 
-import camerawindow;
-
-class Model;
-
 export module model_loading;
+
+import camerawindow;
+import model;
 
 export class Window : public CameraWindow
 {

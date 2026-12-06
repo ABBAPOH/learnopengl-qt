@@ -1,6 +1,13 @@
-#include "mesh.h"
+module;
+
+#include <QtOpenGL/QOpenGLBuffer>
+#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
+#include <QtOpenGL/QOpenGLShaderProgram>
+#include <QtOpenGL/QOpenGLVertexArrayObject>
 
 #include <cstddef>
+
+module mesh;
 
 Mesh::Mesh(QOpenGLFunctions_3_3_Core *funcs, std::vector<Vertex> vertices,
            std::vector<unsigned int> indices, std::vector<Texture> textures)

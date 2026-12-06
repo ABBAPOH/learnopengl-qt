@@ -1,9 +1,19 @@
-#include "model.h"
-#include "qtassimpio.h"
+module;
+
+#include <assimp/Importer.hpp>
+#include <assimp/postprocess.h>
+#include <assimp/scene.h>
 
 #include <QtCore/QDebug>
 #include <QtCore/QFileInfo>
 #include <QtGui/QImage>
+#include <QtOpenGL/QOpenGLFunctions_3_3_Core>
+#include <QtOpenGL/QOpenGLShaderProgram>
+#include <QtOpenGL/QOpenGLTexture>
+
+module model;
+
+import qtassimpio;
 
 Model::Model(QOpenGLFunctions_3_3_Core *funcs, const QString &path)
     : m_funcs(funcs)

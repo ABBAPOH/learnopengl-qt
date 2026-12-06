@@ -1,10 +1,13 @@
-#include "qtassimpio.h"
+module;
 
 #include <assimp/IOStream.hpp>
+#include <assimp/IOSystem.hpp>
 
 #include <QtCore/QFile>
 
 #include <memory>
+
+module qtassimpio;
 
 namespace {
 

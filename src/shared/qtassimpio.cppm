@@ -1,11 +1,12 @@
-#ifndef QTASSIMPIO_H
-#define QTASSIMPIO_H
+module;
 
 #include <assimp/IOSystem.hpp>
 
 #include <QtCore/QString>
 
-class QtIOSystem : public Assimp::IOSystem
+export module qtassimpio;
+
+export class QtIOSystem : public Assimp::IOSystem
 {
 public:
     bool Exists(const char *pFile) const override;
@@ -16,5 +17,3 @@ public:
 private:
     QString resolvePath(const char *pFile) const;
 };
-
-#endif // QTASSIMPIO_H

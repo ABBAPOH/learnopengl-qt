@@ -5,8 +5,6 @@ module;
 
 #include <QtGui/QKeyEvent>
 
-#include <model.h>
-
 #include <memory>
 
 module model_loading;
