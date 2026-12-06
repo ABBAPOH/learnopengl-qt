@@ -1,6 +1,18 @@
-#include "window.h"
+module;
+
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
 
 #include <QtCore/QTime>
+#include <QtGui/QImage>
+#include <QtGui/QMatrix4x4>
+#include <QtOpenGL/QOpenGLWindow>
+
+#include <memory>
+
+module transform;
 
 Window::Window()
 {
