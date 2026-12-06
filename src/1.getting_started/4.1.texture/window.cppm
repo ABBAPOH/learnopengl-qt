@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -9,7 +8,9 @@
 
 #include <memory>
 
-class Window : public BaseWindow
+export module texture;
+
+export class Window : public BaseWindow
 {
 protected:
     void initializeScene() override;
@@ -26,5 +27,3 @@ private:
     std::unique_ptr<QOpenGLShaderProgram> m_program;
     GLuint m_texture {0};
 };
-
-#endif // WINDOW_H

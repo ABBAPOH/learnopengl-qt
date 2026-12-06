@@ -1,6 +1,15 @@
-#include "window.h"
+module;
+
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLVertexArrayObject>
 
 #include <QtCore/QDebug>
+#include <QtGui/QImage>
+
+#include <memory>
+
+module texture;
 
 void Window::initializeScene()
 {
