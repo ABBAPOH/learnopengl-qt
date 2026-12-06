@@ -1,7 +1,5 @@
 module;
 
-#include "camera.h"
-
 #include <QOpenGLFunctions_3_3_Core>
 
 module camerawindow;

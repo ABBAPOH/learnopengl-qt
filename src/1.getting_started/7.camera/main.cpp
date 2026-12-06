@@ -1,7 +1,7 @@
 #include <QtGui/QGuiApplication>
 #include <QtGui/QSurfaceFormat>
 
-import camera;
+import camera_example;
 
 int main(int argc, char *argv[])
 {

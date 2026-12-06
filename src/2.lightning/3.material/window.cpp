@@ -8,12 +8,12 @@ module;
 
 #include <QtCore/QTime>
 
-#include <camera.h>
-
 #include <cmath>
 #include <memory>
 
 module material;
+
+import camera;
 
 namespace {
 

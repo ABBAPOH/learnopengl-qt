@@ -1,12 +1,11 @@
 module;
 
-#include "camera.h"
-
 #include <memory>
 
 export module camerawindow;
 
 import basewindow;
+import camera;
 
 export class CameraWindow : public BaseWindow
 {

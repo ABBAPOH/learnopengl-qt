@@ -1,20 +1,21 @@
-#ifndef CAMERA_H
-#define CAMERA_H
+module;
 
 #include <QtCore/QObject>
 #include <QtGui/QMatrix4x4>
 
-class QWindow;
-class QKeyEvent;
-class QFocusEvent;
-class QMouseEvent;
-class QWheelEvent;
+#include <QWindow>
+#include <QKeyEvent>
+#include <QFocusEvent>
+#include <QMouseEvent>
+#include <QWheelEvent>
 
-using QObjectPointer = QObject *;
-using QWindowPointer = QWindow *;
+export module camera;
+
+export using QObjectPointer = QObject *;
+export using QWindowPointer = QWindow *;
 Q_DECLARE_OPAQUE_POINTER(QWindowPointer);
 
-class Camera : public QObject
+export class Camera : public QObject
 {
     Q_OBJECT
     Q_DISABLE_COPY(Camera)
@@ -93,9 +94,8 @@ private:
     bool m_blockMove {false};
 };
 
-constexpr inline float radians(float angle)
+export constexpr inline float radians(float angle)
 {
     return angle * float(M_PI) / 180.0;
 }
 
-#endif // CAMERA_H

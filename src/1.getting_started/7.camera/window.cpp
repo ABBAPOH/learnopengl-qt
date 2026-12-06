@@ -12,7 +12,7 @@ module;
 #include <memory>
 #include <vector>
 
-module camera;
+module camera_example; // can't name it camera because it conflicts with the camera module
 
 Window::~Window()
 {

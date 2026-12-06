@@ -8,7 +8,7 @@ GuiLibrary {
         "basewindow.cpp",
         "basewindow.cppm",
         "camera.cpp",
-        "camera.h",
+        "camera.cppm",
         "camerawindow.cpp",
         "camerawindow.cppm",
         "mesh.cpp",

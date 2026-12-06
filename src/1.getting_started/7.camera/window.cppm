@@ -10,7 +10,7 @@ module;
 #include <memory>
 #include <vector>
 
-export module camera;
+export module camera_example;
 
 import camerawindow;
 

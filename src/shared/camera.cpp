@@ -1,4 +1,4 @@
-#include "camera.h"
+module;
 
 #include <QtGui/QCursor>
 #include <QtGui/QKeyEvent>
@@ -11,6 +11,8 @@
 #ifdef Q_OS_MAC
 #include <ApplicationServices/ApplicationServices.h>
 #endif
+
+module camera;
 
 void CheckIfProcessTrusted() {
 #ifdef Q_OS_MACOS

@@ -10,12 +10,12 @@ module;
 #include <QtGui/QImage>
 #include <QtGui/QKeyEvent>
 
-#include <camera.h>
-
 #include <cmath>
 #include <memory>
 
 module spot_light;
+
+import camera;
 
 namespace {
 
