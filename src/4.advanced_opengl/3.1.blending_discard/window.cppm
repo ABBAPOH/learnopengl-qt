@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <camerawindow.h>
 
@@ -10,7 +9,9 @@
 
 #include <memory>
 
-class Window : public CameraWindow
+export module blending_discard;
+
+export class Window : public CameraWindow
 {
 public:
     ~Window() override;
@@ -36,5 +37,3 @@ private:
     std::unique_ptr<QOpenGLTexture> m_floorTexture;
     std::unique_ptr<QOpenGLTexture> m_grassTexture;
 };
-
-#endif // WINDOW_H
