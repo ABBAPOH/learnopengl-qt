@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <camerawindow.h>
 
@@ -9,7 +8,9 @@
 
 class Model;
 
-class Window : public CameraWindow
+export module model_loading;
+
+export class Window : public CameraWindow
 {
 public:
     Window();
@@ -28,5 +29,3 @@ private:
     std::unique_ptr<QOpenGLShaderProgram> m_program;
     std::unique_ptr<Model> m_model;
 };
-
-#endif // WINDOW_H

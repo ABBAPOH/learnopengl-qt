@@ -1,8 +1,16 @@
-#include "window.h"
+module;
 
-#include "model.h"
+#include <QMatrix4x4>
+#include <QOpenGLShaderProgram>
 
 #include <QtGui/QKeyEvent>
+
+#include <basewindow.h>
+#include <model.h>
+
+#include <memory>
+
+module model_loading;
 
 Window::Window()
 {

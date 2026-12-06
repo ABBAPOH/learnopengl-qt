@@ -1,6 +1,7 @@
-#include <QGuiApplication>
+#include <QtGui/QGuiApplication>
+#include <QtGui/QSurfaceFormat>
 
-#include "window.h"
+import model_loading;
 
 int main(int argc, char *argv[])
 {
