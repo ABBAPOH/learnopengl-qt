@@ -4,7 +4,7 @@ OpenGLApplication {
     Depends { name: "cameralib" }
     files: [
         "*.cpp",
-        "*.h",
+        "*.cppm",
         "*.qrc",
     ]
 }

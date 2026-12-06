@@ -1,8 +1,19 @@
-#include "window.h"
+module;
+
+#include <QMatrix4x4>
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLVertexArrayObject>
+#include <QVector3D>
 
 #include <QtCore/QTime>
 
+#include <camera.h>
+
 #include <cmath>
+#include <memory>
+
+module material;
 
 namespace {
 
