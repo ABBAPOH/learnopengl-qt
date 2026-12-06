@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <camerawindow.h>
 
@@ -10,7 +9,9 @@
 
 #include <memory>
 
-class Window : public CameraWindow
+export module stencil_testing;
+
+export class Window : public CameraWindow
 {
 public:
     ~Window() override;
@@ -34,5 +35,3 @@ private:
     std::unique_ptr<QOpenGLTexture> m_cubeTexture;
     std::unique_ptr<QOpenGLTexture> m_floorTexture;
 };
-
-#endif // WINDOW_H
