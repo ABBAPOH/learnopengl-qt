@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <camerawindow.h>
 
@@ -11,7 +10,9 @@
 
 #include <memory>
 
-class Window : public CameraWindow
+export module light;
+
+export class Window : public CameraWindow
 {
 protected:
     void initializeScene() override;
@@ -33,5 +34,3 @@ private:
     std::unique_ptr<QOpenGLShaderProgram> m_program;
     std::unique_ptr<QOpenGLShaderProgram> m_lampProgram;
 };
-
-#endif // WINDOW_H
