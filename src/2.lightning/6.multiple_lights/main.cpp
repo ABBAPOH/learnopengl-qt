@@ -1,8 +1,9 @@
-#include <QGuiApplication>
-
-#include "window.h"
+#include <QtGui/QGuiApplication>
+#include <QtGui/QSurfaceFormat>
 
 #include <assimp/Importer.hpp>
+
+import multiple_lights;
 
 int main(int argc, char *argv[])
 {

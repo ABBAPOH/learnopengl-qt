@@ -1,8 +1,22 @@
-#include "window.h"
+module;
 
+#include <QMatrix4x4>
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
+#include <QVector3D>
+
+#include <QtGui/QImage>
 #include <QtGui/QKeyEvent>
 
+#include <basewindow.h>
+#include <camera.h>
+
 #include <cmath>
+#include <memory>
+
+module multiple_lights;
 
 namespace {
 
