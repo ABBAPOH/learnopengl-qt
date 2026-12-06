@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -11,7 +10,9 @@
 
 #include <memory>
 
-class Window : public BaseWindow
+export module square;
+
+export class Window : public BaseWindow
 {
 public:
     Window();
@@ -40,5 +41,3 @@ private:
     QMatrix4x4 m_view;
     QMatrix4x4 m_projection;
 };
-
-#endif // WINDOW_H
