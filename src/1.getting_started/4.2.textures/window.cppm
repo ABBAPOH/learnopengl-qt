@@ -1,5 +1,4 @@
-#ifndef WINDOW_H
-#define WINDOW_H
+module;
 
 #include <basewindow.h>
 
@@ -10,7 +9,9 @@
 
 #include <memory>
 
-class Window : public BaseWindow
+export module textures;
+
+export class Window : public BaseWindow
 {
 public:
     ~Window() override;
@@ -31,5 +32,3 @@ private:
     std::unique_ptr<QOpenGLTexture> m_texture1;
     std::unique_ptr<QOpenGLTexture> m_texture2;
 };
-
-#endif // WINDOW_H

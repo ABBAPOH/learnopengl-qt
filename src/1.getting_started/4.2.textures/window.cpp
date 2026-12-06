@@ -1,4 +1,15 @@
-#include "window.h"
+module;
+
+#include <QOpenGLBuffer>
+#include <QOpenGLShaderProgram>
+#include <QOpenGLTexture>
+#include <QOpenGLVertexArrayObject>
+
+#include <QtGui/QImage>
+
+#include <memory>
+
+module textures;
 
 Window::~Window()
 {
