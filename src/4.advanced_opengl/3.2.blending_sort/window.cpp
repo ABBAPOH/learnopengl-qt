@@ -74,16 +74,19 @@ void Window::paintScene()
         { 0.5f, 0.0f, -0.6f}
     };
 
-    std::map<float, QVector3D> sortedWindows;
+    std::vector<std::pair<float, QVector3D>> sortedWindows;
+    sortedWindows.reserve(std::size(windows));
     for (const QVector3D &window : windows) {
         const float distance = (m_camera->position() - window).length();
-        sortedWindows[distance] = window;
+        sortedWindows.emplace_back(distance, window);
     }
+    std::sort(sortedWindows.begin(), sortedWindows.end(),
+              [](const auto &a, const auto &b) { return a.first > b.first; });
 
     m_windowTexture->bind();
     {
         QOpenGLVertexArrayObject::Binder vaoBinder(&m_windowVao);
-        for (const auto &window : sortedWindows | std::views::reverse) {
+        for (const auto &window : sortedWindows) {
             QMatrix4x4 model;
             model.translate(window.second);
             m_program->setUniformValue("model", model);
