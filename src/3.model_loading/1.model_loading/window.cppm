@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module model_loading;
 
 import std;
@@ -8,6 +12,7 @@ import model;
 
 export class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     Window();
     ~Window() override;

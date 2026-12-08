@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module light;
 
 import std;
@@ -7,6 +11,7 @@ import camerawindow;
 
 export class Window : public CameraWindow
 {
+    Q_OBJECT
 protected:
     void initializeScene() override;
     void paintScene() override;

@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module transform;
 
 import std;
@@ -7,6 +11,7 @@ import basewindow;
 
 export class Window : public BaseWindow
 {
+    Q_OBJECT
 public:
     Window();
     ~Window() override;

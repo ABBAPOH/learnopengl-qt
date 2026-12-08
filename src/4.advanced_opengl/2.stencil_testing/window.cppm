@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module stencil_testing;
 
 import std;
@@ -6,6 +10,7 @@ import camerawindow;
 
 export class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     ~Window() override;
 

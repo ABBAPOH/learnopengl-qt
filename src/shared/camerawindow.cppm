@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module camerawindow;
 
 import std;
@@ -6,6 +10,7 @@ import camera;
 
 export class CameraWindow : public BaseWindow
 {
+    Q_OBJECT
 public:
     CameraWindow();
 

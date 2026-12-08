@@ -1,5 +1,6 @@
 module;
 
+#include <QtCore/QObject>
 #include <QtGui/qopengl.h>
 
 export module texture;
@@ -10,6 +11,7 @@ import basewindow;
 
 export class Window : public BaseWindow
 {
+    Q_OBJECT
 protected:
     void initializeScene() override;
     void paintScene() override;

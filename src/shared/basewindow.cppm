@@ -1,5 +1,7 @@
 module;
 
+#include <QtCore/QObject>
+
 export module basewindow;
 
 import qt_gui;
@@ -7,6 +9,7 @@ import qt_opengl;
 
 export class BaseWindow : public QOpenGLWindow
 {
+    Q_OBJECT
 public:
     BaseWindow();
 

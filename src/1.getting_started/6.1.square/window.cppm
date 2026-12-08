@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module square;
 
 import std;
@@ -8,6 +12,7 @@ import basewindow;
 
 export class Window : public BaseWindow
 {
+    Q_OBJECT
 public:
     Window();
     ~Window() override;

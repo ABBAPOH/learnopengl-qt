@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module point_light;
 
 import std;
@@ -7,6 +11,7 @@ import camerawindow;
 
 export class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     ~Window() override;
 

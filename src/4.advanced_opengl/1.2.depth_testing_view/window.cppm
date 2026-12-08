@@ -1,3 +1,7 @@
+module;
+
+#include <QtCore/QObject>
+
 export module depth_testing_view;
 
 import std;
@@ -6,6 +10,7 @@ import camerawindow;
 
 export class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     ~Window() override;
 
