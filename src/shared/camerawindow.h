@@ -8,6 +8,7 @@
 
 class CameraWindow : public BaseWindow
 {
+    Q_OBJECT
 public:
     CameraWindow();
 

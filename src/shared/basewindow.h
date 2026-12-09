@@ -8,6 +8,7 @@ class QKeyEvent;
 
 class BaseWindow : public QOpenGLWindow
 {
+    Q_OBJECT
 public:
     BaseWindow();
 

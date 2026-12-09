@@ -14,6 +14,7 @@
 
 class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     ~Window() override;
 

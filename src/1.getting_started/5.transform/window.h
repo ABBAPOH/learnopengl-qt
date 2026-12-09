@@ -12,6 +12,7 @@
 
 class Window : public BaseWindow
 {
+    Q_OBJECT
 public:
     Window();
     ~Window() override;

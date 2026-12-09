@@ -13,6 +13,7 @@
 
 class Window : public CameraWindow
 {
+    Q_OBJECT
 protected:
     void initializeScene() override;
     void paintScene() override;

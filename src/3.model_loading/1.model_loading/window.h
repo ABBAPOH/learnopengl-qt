@@ -11,6 +11,7 @@ class Model;
 
 class Window : public CameraWindow
 {
+    Q_OBJECT
 public:
     Window();
     ~Window() override;

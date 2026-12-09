@@ -11,6 +11,7 @@
 
 class Window : public BaseWindow
 {
+    Q_OBJECT
 protected:
     void initializeScene() override;
     void paintScene() override;
