@@ -8,12 +8,12 @@
 
 #include <cmath>
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
 #include <ApplicationServices/ApplicationServices.h>
 #endif
 
 void CheckIfProcessTrusted() {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     CFStringRef keys[] = { kAXTrustedCheckOptionPrompt };
     CFTypeRef values[] = { kCFBooleanTrue };
     CFDictionaryRef options = CFDictionaryCreate(NULL,
