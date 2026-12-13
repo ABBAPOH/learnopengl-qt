@@ -1,5 +1,6 @@
 module;
 
+#include <QtCore/qlist.h>
 #include <QtCore/qobjectdefs.h>
 
 export module triangle;

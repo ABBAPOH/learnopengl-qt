@@ -1,5 +1,6 @@
 module;
 
+#include <QtCore/qlist.h>
 #include <QtCore/qobjectdefs.h>
 #include <QtGui/qopengl.h>
 
