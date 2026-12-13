@@ -1,6 +1,7 @@
 module;
 
-#include <QtCore/QObject>
+#include <QtCore/qobjectdefs.h>
+#include <QtCore/qmetatype.h>
 
 export module camera;
 

@@ -1,6 +1,6 @@
 module;
 
-#include <QtCore/QObject>
+#include <QtCore/qobjectdefs.h>
 #include <QtGui/qopengl.h>
 
 export module texture;

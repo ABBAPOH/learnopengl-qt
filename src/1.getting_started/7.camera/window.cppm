@@ -1,6 +1,6 @@
 module;
 
-#include <QtCore/QObject>
+#include <QtCore/qobjectdefs.h>
 
 export module camera_example;
 
