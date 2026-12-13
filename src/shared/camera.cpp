@@ -2,7 +2,7 @@ module;
 
 #include <QtCore/QDebug>
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
 #include <ApplicationServices/ApplicationServices.h>
 #endif
 
