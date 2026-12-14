@@ -9,7 +9,6 @@ module;
 module camera;
 
 import std;
-import qt_core;
 import qt_gui;
 
 void CheckIfProcessTrusted() {

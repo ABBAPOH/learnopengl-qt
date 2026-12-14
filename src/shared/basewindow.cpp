@@ -4,7 +4,6 @@ module;
 
 module basewindow;
 
-import qt_gui;
 import qt_opengl;
 
 BaseWindow::BaseWindow()

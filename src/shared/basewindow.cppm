@@ -4,8 +4,6 @@ module;
 
 export module basewindow;
 
-import qt_core;
-import qt_gui;
 import qt_opengl;
 
 export class BaseWindow : public QOpenGLWindow

@@ -6,8 +6,6 @@ module;
 module direct_light;
 
 import std;
-import qt_core;
-import qt_gui;
 import qt_opengl;
 
 namespace {

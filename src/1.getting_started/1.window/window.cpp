@@ -5,7 +5,6 @@ module;
 
 module window;
 
-import qt_gui;
 import qt_opengl;
 
 Window::Window()

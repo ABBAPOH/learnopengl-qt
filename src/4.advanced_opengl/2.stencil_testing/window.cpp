@@ -5,8 +5,6 @@ module;
 module stencil_testing;
 
 import std;
-import qt_core;
-import qt_gui;
 import qt_opengl;
 
 Window::~Window()

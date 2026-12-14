@@ -5,8 +5,6 @@ module;
 export module texturemap;
 
 import std;
-import qt_core;
-import qt_gui;
 import qt_opengl;
 import camerawindow;
 

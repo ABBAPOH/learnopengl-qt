@@ -15,6 +15,8 @@ module;
 
 export module qt_gui;
 
+export import qt_core;
+
 export using ::QCursor;
 export using ::QFocusEvent;
 export using ::QGuiApplication;

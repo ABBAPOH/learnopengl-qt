@@ -7,8 +7,6 @@ module;
 module mesh;
 
 import std;
-import qt_core;
-import qt_gui;
 import qt_opengl;
 
 Mesh::Mesh(QOpenGLFunctions_3_3_Core *funcs, std::vector<Vertex> vertices,

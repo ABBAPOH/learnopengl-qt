@@ -5,8 +5,6 @@ module;
 module camera_example; // can't name it camera because it conflicts with the camera module
 
 import std;
-import qt_core;
-import qt_gui;
 import qt_opengl;
 
 Window::~Window()

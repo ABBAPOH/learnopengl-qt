@@ -5,7 +5,6 @@ module;
 export module depth_testing_view;
 
 import std;
-import qt_core;
 import qt_opengl;
 import camerawindow;
 

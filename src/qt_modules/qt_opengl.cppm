@@ -11,6 +11,8 @@ module;
 
 export module qt_opengl;
 
+export import qt_gui;
+
 export using ::QOpenGLBuffer;
 export using ::QOpenGLFunctions_3_3_Core;
 export using ::QOpenGLShader;

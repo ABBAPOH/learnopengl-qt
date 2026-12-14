@@ -5,7 +5,6 @@ module;
 
 export module camera;
 
-import qt_core;
 import qt_gui;
 
 export using QObjectPointer = QObject *;

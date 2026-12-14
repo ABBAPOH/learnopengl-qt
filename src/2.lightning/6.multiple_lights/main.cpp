@@ -1,7 +1,5 @@
 #include <assimp/Importer.hpp>
 
-import qt_core;
-
 import qt_gui;
 
 import multiple_lights;

@@ -6,7 +6,6 @@ module;
 export module texture;
 
 import std;
-import qt_core;
 import qt_opengl;
 import basewindow;
 

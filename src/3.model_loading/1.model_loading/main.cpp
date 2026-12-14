@@ -1,5 +1,3 @@
-import qt_core;
-
 import qt_gui;
 
 import model_loading;
