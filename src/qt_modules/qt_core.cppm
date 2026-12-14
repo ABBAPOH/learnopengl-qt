@@ -24,6 +24,7 @@ export using ::QEvent;
 export using ::QFile;
 export using ::QFileInfo;
 export using ::QIODevice;
+export using ::QMetaObject;
 export using ::QLatin1Char;
 export using ::QLatin1String;
 export using ::QObject;

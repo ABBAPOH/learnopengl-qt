@@ -1,7 +1,7 @@
 module;
 
 #include <QtCore/qlist.h>
-#include <QtCore/qobjectdefs.h>
+#include <QtCore/qtmetamacros.h>
 
 export module window;
 
