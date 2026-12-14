@@ -33,6 +33,7 @@ export using ::QString;
 export using ::QTime;
 export using ::QTimerEvent;
 export using ::qint64;
+export using ::tst_QList;
 
 // Free functions, not members, so exporting the class does not export them.
 export using ::operator+;
