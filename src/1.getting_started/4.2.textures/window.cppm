@@ -1,11 +1,11 @@
 module;
 
-#include <QtCore/qlist.h>
-#include <QtCore/qobjectdefs.h>
+#include <QtCore/qtmetamacros.h>
 
 export module textures;
 
 import std;
+import qt_core;
 import qt_opengl;
 import basewindow;
 

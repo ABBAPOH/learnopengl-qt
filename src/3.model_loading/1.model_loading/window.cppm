@@ -1,11 +1,11 @@
 module;
 
-#include <QtCore/qlist.h>
-#include <QtCore/qobjectdefs.h>
+#include <QtCore/qtmetamacros.h>
 
 export module model_loading;
 
 import std;
+import qt_core;
 import qt_gui;
 import qt_opengl;
 import camerawindow;
