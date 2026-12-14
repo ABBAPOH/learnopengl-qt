@@ -1,10 +1,10 @@
 module;
 
-#include <QtCore/qlist.h>
 #include <QtCore/qtmetamacros.h>
 
 export module window;
 
+import qt_core;
 import qt_gui;
 import qt_opengl;
 
